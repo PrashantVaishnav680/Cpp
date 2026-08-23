@@ -20,7 +20,6 @@ A collection of my **C++ programs, DSA practice, algorithms, and problem-solving
 * **C++ Standard:** C++17 or later
 * **IDE / Editor:** VS Code, CodeBlocks, or any C++ IDE
 * **Git:** Required for cloning the repository
-* **OS:** Windows / Linux / macOS
 
 ## 🚀 Run
 
